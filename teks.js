@@ -84,7 +84,7 @@ di borngin i do tubu Kristus i.`
 
 // ===== Pamuhai =====
 "K2": {
-  label: `PAMUHAI`,
+  label: `Acara 2 · PAMUHAI`,
   title: `Pamuhai`,
   who: `Uluan & Huria`,
   text: `U: Nunga jumpang ari pesta, ima parningotan ari hatutubu ni Tuhanta Jesus Kristus. Tama situtu hita mamuji Debata, ai nunga patar di hita holong ni rohaNa. Gabe jolma do Ibana di bagasan sadari on. Sangap, sangap ma di Jahowa. Antong ale dongan, taparade jala tapaserep rohanta laho mamuji Ibana.
@@ -118,7 +118,7 @@ Lomo ni roha ni Debata do hita jolma on.`
 
 // ===== Votum – Introitus – Tangiang =====
 "K3": {
-  label: `Acara 3`,
+  label: `Acara 3 · Votum – Introitus – Tangiang`,
   title: `Votum – Introitus – Tangiang`,
   who: `Uluan & Huria`,
   text: `U: Marhitehite Goar ni Debata Ama dohot Goar ni AnakNa, Tuhan Jesus Kristus dohot Goar ni Tondi Parbadia, na tumompa langit dohot tano on.
