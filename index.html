@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <title>Natal Ama HKBP Hutaraja 2026</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#5e0f18">
 <style>
 :root{--bg:#0b2a21;--card:#123a2e;--ink:#f8f1de;--mut:#b7cbbb;--line:#2e5c49;--pri:#f5d27a;--on:#3a1608;--acc:#ffa294;--hl:#5c2026;--fs:18px}
 :root[data-t=terang]{--bg:#f7f3ea;--card:#fff;--ink:#1d2433;--mut:#667085;--line:#e5dccb;--pri:#14285a;--on:#fff;--acc:#9b1c2e;--hl:#fdf0c8}
@@ -414,5 +417,58 @@ q('#jb').onclick=()=>{
   const s=document.createElement('button');s.type='button';s.className='g utama';s.textContent='Bagikan';s.onclick=()=>navigator.share({files:[f]}).catch(()=>{});h.querySelector('.tb').append(s)});
  h.scrollIntoView({behavior:'smooth'});
 };
+})();
+</script>
+<!--beranda-->
+<style>
+.pohon{display:none!important}
+.kota{display:block;width:100%;height:auto;border-radius:22px;border:1px solid #f5d27a55;box-shadow:0 14px 34px #0007;margin:0 0 16px}
+.kota .kd{animation:kedip 2.6s ease-in-out infinite alternate}
+.kota .cahaya{animation:napas 3.4s ease-in-out infinite alternate;transform-origin:200px 178px}
+@keyframes kedip{from{opacity:.25}to{opacity:1}}
+@keyframes napas{from{opacity:.6;transform:scale(.95)}to{opacity:1;transform:scale(1.06)}}
+.aksi{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 18px}
+.aksi button{padding:15px 8px;border-radius:16px;border:1px solid #f5d27a66;background:var(--card);color:var(--ink);font:600 16px system-ui;cursor:pointer}
+.aksi .u{grid-column:1/-1;border:0;background:linear-gradient(#ffe39a,#e0ad45);color:#3a1608;font-weight:700;font-size:18px}
+#be{width:min(620px,100%);height:auto;max-height:88%;padding:16px 16px 24px;overflow:auto}
+#be h2{margin:0 0 12px;font-size:21px;color:var(--pri)}
+#be .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+#be .g button{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:14px system-ui}
+#be .g b{font-size:24px;color:var(--pri)}
+#be .t{width:100%;margin-top:12px;padding:13px;border-radius:14px;border:1px solid var(--line);background:none;color:var(--ink);font:16px system-ui}
+@media (prefers-reduced-motion:reduce){.kota .kd,.kota .cahaya{animation:none}}
+</style>
+<dialog id="be" aria-label="Buku Ende"><h2>Buku Ende malam ini</h2><div class="g"></div><button type="button" class="t">Tutup</button></dialog>
+<script>
+(()=>{
+const m=document.getElementById('m'),be=document.getElementById('be'),g=be.querySelector('.g');
+const R=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
+let titik='';for(let i=0;i<46;i++){const r=n=>Math.abs(Math.sin(i*n)*43758.5)%1;titik+=`<circle class="kd" style="animation-delay:${(i%10)*.26}s" cx="${(r(12.9898)*400).toFixed(1)}" cy="${(r(78.233)*130).toFixed(1)}" r="${i%4?1:1.7}" fill="#fff6d8"/>`}
+const rumah=[[18,160,34],[52,148,28],[80,166,38],[282,158,34],[316,144,30],[346,164,36]].map(([x,y,w])=>R(x,y,w,210-y,'#0a1a26')+`<path d="M${x} ${y}q${w/2} ${-w/2.4} ${w} 0z" fill="#0a1a26"/>`+R(x+w/2-4,y+12,8,11,'#ffcf6b')).join('');
+const KOTA=`<svg class="kota" viewBox="0 0 400 230" role="img" aria-label="Malam di Betlehem"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050d24"/><stop offset=".65" stop-color="#1d2f57"/><stop offset="1" stop-color="#6b3a3f"/></linearGradient><radialGradient id="rg"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".35" stop-color="#ffb23e" stop-opacity=".65"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient></defs>${R(0,0,400,230,'url(#lg)')}${titik}<circle cx="338" cy="46" r="17" fill="#fdf0c4"/><circle cx="330" cy="41" r="16" fill="#0d1a38"/><path d="M0 190Q90 140 180 180T400 165V230H0z" fill="#12283a"/>${rumah}<circle class="cahaya" cx="200" cy="178" r="78" fill="url(#rg)"/><path d="M146 162 200 124l54 38-6 6-48-33-48 33z" fill="#3a2314"/><path d="M158 164 200 135l42 29v46h-84z" fill="#5a3418"/><path d="M168 210v-34q32-30 64 0v34z" fill="#ffd27a"/><path d="M188 192h24l-4 10h-16z" fill="#7a4a24"/><path d="M190 191q10-12 20 0z" fill="#fffaf0"/><path d="M178 210q-3-30 8-32t6 32zM222 210q3-24-7-26t-7 26z" fill="#4a2a18"/><circle cx="185" cy="173" r="6" fill="#4a2a18"/><circle cx="214" cy="179" r="5.5" fill="#4a2a18"/><path d="M0 214q100-20 200-6t200-8v30H0z" fill="#08151f"/></svg>`;
+function lagu(){
+ return A.flatMap((a,i)=>{
+  if(!a.b.some(b=>b.t=='bait'))return [];
+  const s=[a.title,...a.b.filter(b=>b.t=='head'||b.t=='note').map(b=>b.x)].join(' | '),k=s.match(/B\.E\. No\. (\d+)(?::([\d+\-]+))?/);
+  if(!k)return [];
+  return [{i,n:k[1],ayat:k[2]||'',dari:num(a),judul:(s.slice(k.index).match(/“([^”]+)”/)||[])[1]||''}];
+ });
+}
+function pasang(){
+ if(S.i>=0||m.querySelector('.kota')||!m.querySelector('.hero'))return;
+ m.querySelector('.tag').insertAdjacentHTML('beforebegin',KOTA);
+ const d=document.createElement('div');d.className='aksi';
+ d.innerHTML='<button type="button" class="u" data-a="mulai">Mulai Ibadah ›</button><button type="button" data-a="lagu">♪ Buku Ende</button><button type="button" data-a="daftar">☰ Susunan Acara</button>';
+ d.onclick=e=>{const x=e.target.dataset.a;
+  if(x=='mulai')go(0);
+  if(x=='daftar')document.getElementById('ls').click();
+  if(x=='lagu'){g.innerHTML=lagu().map(l=>`<button type="button" data-i="${l.i}"><b>${l.n}${l.ayat?`<small>:${l.ayat}</small>`:''}</b><span>${esc(l.judul)}</span><small>${l.dari}</small></button>`).join('');be.showModal()}
+ };
+ m.querySelector('h1').after(d);
+}
+new MutationObserver(pasang).observe(m,{childList:true});pasang();
+be.onclick=e=>{const b=e.target.closest('[data-i]');if(b){be.close();go(+b.dataset.i)}else if(e.target==be||e.target.classList.contains('t'))be.close()};
+for(const t of['touchstart','touchend','keydown'])be.addEventListener(t,e=>e.stopPropagation(),{passive:true});
+if(!window.claude&&location.protocol=='https:'&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
 </script>
