@@ -294,7 +294,7 @@ Yesaya 5:24`
 },
 
 // ===== Koor: Punguan Ina Sion =====
-"K14b": {
+"K14": {
   label: `Acara 14 · Koor`,
   title: `Koor: Punguan Ina Sion`,
   who: `Ina Sion`,
