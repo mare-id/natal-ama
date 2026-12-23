@@ -278,7 +278,7 @@ i ma partangiangan Ni na porsea i.`
   label: `Acara 13 · Liturgi Ayat`,
   title: `Liturgi III: Hona Uhum Jolma Alani Dosana`,
   who: `Ruas Ama Lingkungan Galatia`,
-  text: `Prolog: Ale jolma manisia! Molo tung pe las roham dung diula ho dosa, satongkin do las ni rohami! Ai pintor mangihut ma uhum ni Debata. Aha ma upam molo manimbil ho sian dalan ni Debata? Nda uhum do na ro? Hamatean do jambar ni siula dosa. Tatangihon ma uhum ni Debata tu jolma siula dosa marhite liturgi na patoluhon on.
+  text: `Prolog: Ale jolma manisia! Molo tung pe las roham dung diula ho dosa, satongkin do las ni rohami! Ai pintor mangihut ma uhum ni Debata. Aha ma upam molo manimbil ho sian dalan ni Debata? Nda uhum do na ro? Hamatean do jambar ni siula dosa.
 
 AYAT:
 3 Musa 5:17
