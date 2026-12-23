@@ -262,8 +262,8 @@ Poda 15:27`
 },
 
 // ===== B.E. No. 41:2 “Hamu Na Marsak Roha” =====
-"K13": {
-  label: `Acara 13 · Marende`,
+"K12": {
+  label: `Acara 12 · Marende`,
   title: `B.E. No. 41:2 “Hamu Na Marsak Roha”`,
   who: `Ruas`,
   text: `[Ayat 2]
@@ -274,8 +274,8 @@ i ma partangiangan Ni na porsea i.`
 },
 
 // ===== Liturgi III: Hona Uhum Jolma Alani Dosana =====
-"K14": {
-  label: `Acara 14 · Liturgi Ayat`,
+"K13": {
+  label: `Acara 13 · Liturgi Ayat`,
   title: `Liturgi III: Hona Uhum Jolma Alani Dosana`,
   who: `Ruas Ama Lingkungan Galatia`,
   text: `Prolog: Ale jolma manisia! Molo tung pe las roham dung diula ho dosa, satongkin do las ni rohami! Ai pintor mangihut ma uhum ni Debata. Aha ma upam molo manimbil ho sian dalan ni Debata? Nda uhum do na ro? Hamatean do jambar ni siula dosa. Tatangihon ma uhum ni Debata tu jolma siula dosa marhite liturgi na patoluhon on.
