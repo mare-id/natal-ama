@@ -198,7 +198,7 @@ Ende ni suruan i, sangap ma di Tuhan i.`
   label: `Acara 7 · Liturgi Ayat`,
   title: `Liturgi I: Taringot Tu Panompaon`,
   who: `Ruas Ama Lingkungan Jeremia`,
-  text: `Prolog: Ditompa Debata do langit dohot tano on di bagasan onom ari. Di ari papituhon maradian do Ibana. Ditompa do di bagasan haulion. Tabege barita panompaon ni Debata marhite liturgi na parjolo on.
+  text: `Prolog: Ditompa Debata do langit dohot tano on di bagasan onom ari. Di ari papituhon maradian do Ibana. Ditompa do di bagasan haulion.
 
 AYAT:
 Roma 11:36
@@ -238,7 +238,7 @@ Ai naeng patupaonku, las ni rohaM di Ho.`
   label: `Acara 10 · Liturgi Ayat`,
   title: `Liturgi II: Angka Dosa Ni Jolma`,
   who: `Ruas Ama Lingkungan Efesus`,
-  text: `Prolog: Dung ditompa Debata jolma i, dibahen do jolma i asa sonang mian jala maringanan di sada porlak, i ma Porlak Eden. Dilehon do nasa na ringkot di ngolu ni jolma i. Alai gok hajahaton do jolma i. Tabege ma barita taringot tu pangalaho ni dosa di ngolu ni jolma i marhite liturgi na paduahon on.
+  text: `Prolog: Dung ditompa Debata jolma i, dibahen do jolma i asa sonang mian jala maringanan di sada porlak, i ma Porlak Eden. Dilehon do nasa na ringkot di ngolu ni jolma i. Alai gok hajahaton do jolma i.
 
 AYAT:
 Jakobus 3:1-2
@@ -320,7 +320,7 @@ lao manjangkon na manopot hajolmaon.`
   label: `Acara 16 · Liturgi Ayat`,
   title: `Liturgi IV: Bagabaga Haroro Ni Sipalua`,
   who: `Ruas Ama Lingkungan Judika`,
-  text: `Prolog: Ndang manahan hape jolma i ala uhum ni Debata. Mangangguhi ala songon i posi ni uhum ni Debata. Jala nunga tung di linggoman ni lisop ni hamatean. Alai parasiroha do Debata. Dibagabagahon do haroro ni Mesias na gabe Sipalua jolma pardosa. Tabege ma barita bagabaga ni Debata taringot tu Sipalua i marhite liturgi na paopathon on.
+  text: `Prolog: Ndang manahan hape jolma i ala uhum ni Debata. Mangangguhi ala songon i posi ni uhum ni Debata. Jala nunga tung di linggoman ni lisop ni hamatean. Alai parasiroha do Debata. Dibagabagahon do haroro ni Mesias na gabe Sipalua jolma pardosa.
 
 AYAT:
 Hesekiel 34:23
@@ -361,7 +361,7 @@ tasomba ma Ibana, tasomba ma Ibana, Rajanta.`
   label: `Acara 19 · Liturgi Ayat`,
   title: `Liturgi V: Hatutubu Ni Jesus Sipalua`,
   who: `Ruas Ama Lingkungan Exaudi`,
-  text: `Prolog: Dipasaut Debata do bagabaga taringot tu Mesias i marhite hatutubu ni Jesus Kristus di huta Betlehem. Di bagasan haleaon do Ibana tubu, alai gabe malua jolma sian pardosaonna. Tabege ma barita hatutubu ni Jesus Sipalua i marhite liturgi na palimahon on.
+  text: `Prolog: Dipasaut Debata do bagabaga taringot tu Mesias i marhite hatutubu ni Jesus Kristus di huta Betlehem. Di bagasan haleaon do Ibana tubu, alai gabe malua jolma sian pardosaonna.
 
 AYAT:
 Johannes 3:16
@@ -417,7 +417,7 @@ Ala ro Sipangolu Jesus Tuhanta i.`
   label: `Acara 22 · Liturgi Ayat`,
   title: `Liturgi VI: Ama Na Manghaholongi Pangisi Ni Bagasna`,
   who: `Ruas Ama Lingkungan Letare`,
-  text: `Prolog: Nunga ro Jesus i tu portibi on. Tapaloas ma Jesus mian di rohanta, asa Ibana manosoi hita di angka ulaon na denggan. Lumobi di hajongjongan ni ama di bagasna, di huria nang masyarakat. Tabege pangantusion na dumasip taringot tu angka ama na manghaholongi pangisi ni bagasna marhite liturgi na paonomhon on.
+  text: `Prolog: Nunga ro Jesus i tu portibi on. Tapaloas ma Jesus mian di rohanta, asa Ibana manosoi hita di angka ulaon na denggan. Lumobi di hajongjongan ni ama di bagasna, di huria nang masyarakat.
 
 AYAT:
 Josua 24:15c
@@ -453,7 +453,7 @@ Paboa na marguna do Panondang na ro i di ho.`
   label: `Acara 24 · Liturgi Ayat`,
   title: `Liturgi VII: Ama Na Marmahani Pangisi Ni Bagasna`,
   who: `Parhalado Ama`,
-  text: `Prolog: Hamu angka dongan sahaporseaon, lumobi ma di hita Ama. Tapatupa do liturgi na marojahan tu tohonanta songon ama hita di huria i, i ma “Na Marmahani Pangisi ni Bagasna”, jala sitiruon di tongatonga ni keluarga. Tabege ma hata ni Debata dohot pangajarionNa tu hita ama, marhite liturgi ni Parhalado Ama on.
+  text: `Prolog: Hamu angka dongan sahaporseaon, lumobi ma di hita Ama. Tapatupa do liturgi na marojahan tu tohonanta songon ama hita di huria i, i ma “Na Marmahani Pangisi ni Bagasna”, jala sitiruon di tongatonga ni keluarga.
 
 AYAT:
 Parmahan na denggan…
