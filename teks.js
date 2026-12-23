@@ -69,7 +69,7 @@ Di borngin i do tubu Kristus i,
 di borngin i do tubu Kristus i.
 
 [Ayat 2]
-Sian na dao parroha sian purba
+Sian na dao parroha sian Purba
 ro do tinogihon ni bintang i.
 Marsinggang be nasida lao marsomba
 tu Jesus Kristus Sipalua i.
@@ -174,7 +174,7 @@ Bege ende ni suruan, sangap ma di Tuhan i.
 Nunga tubu Sipalua, Raja Sipardame i.
 Dipadame Debatanta do diriNa tu pardosa.
 Nunga tubu Kristus i, di huta Betlehem i.
-Ende ni suruani, sangap ma di Tuhan i.
+Ende ni suruan i, sangap ma di Tuhan i.
 
 [Ayat 2]
 Kristus Raja sian surgo tuat tu portibion.
@@ -227,10 +227,10 @@ Amos 9:6`
   title: `B.E. No. 39:1 “Beha Ma Panjalongku”`,
   who: `Ruas`,
   text: `[Ayat 1]
-Beha ma panjalongku di Ho, o Tuhanki?
+Beha ma panjalongku di Ho, o Tuhanhi?
 Beha ma panomungku di Ho, o Rajangki?
 Sondangi ma rohangku, na holom na bodo.
-Ai naeng patupaonku, las ni rohaM di Ho.`
+Ai naeng patupaonhu, las ni rohaM di Ho.`
 },
 
 // ===== Liturgi II: Angka Dosa Ni Jolma =====
@@ -505,8 +505,8 @@ U: Ale Tuhan, tangihon pangidoan nami, asa marhitehite i, lam marbungaran haraja
 # Marende B.E. No. 691:6 “Hupasahat Ma Tu Jesus”
 
 [Ayat 6]
-Mauliate ma rohangku ala au hinonghopMi.
-Pujionku ma goarMu salelenglelengna i.
+Mauliate ma rohangku ala au hinophopMi.
+Pujionhu ma goarMu salelenglelengna i.
 Hupasahat ma tu Jesus saluhutna diringki,
 hupasahat ma tu Jesus saluhutna ngolungki.`
 },
