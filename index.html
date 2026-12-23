@@ -447,7 +447,11 @@ q('#jb').onclick=()=>{
 #be .g b{font-size:24px;color:var(--pri)}
 #be .t{width:100%;margin-top:12px;padding:13px;border-radius:14px;border:1px solid var(--line);background:none;color:var(--ink);font:16px system-ui}
 @media (prefers-reduced-motion:reduce){.kota .kd,.kota .cahaya{animation:none}}
+#qd{width:min(440px,100%);height:auto;max-height:94%;padding:16px 16px 20px;text-align:center}
+#qd h2{margin:0 0 10px;color:var(--pri)}#qd img{width:min(100%,58vh);background:#fff;border-radius:16px}#qd p{margin:8px 0;font-size:16px}
+#qd .t{width:100%;margin-top:8px;padding:13px;border-radius:14px;border:1px solid var(--line);background:none;color:var(--ink);font:16px system-ui}
 </style>
+<dialog id="qd" aria-label="Ajak jemaat lain"><h2>Scan untuk ikut</h2><img alt="QR code aplikasi Natal Ama" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAaQAAAGkAQAAAABWN2yYAAAC6klEQVR4Xu1cW27DIBBcqv47N+j9j9Ub2Ceg2ic4jqtSUpSaGUUVonawl2FfsEmZ2rG9td9DRLirBqQBaZwB3AA3wI2f4NIrZUsBIuL2jbSTNvvUF8DC7nFpbjSjSxpZsTL9dOR0o7xS+si0sAtZLoCnd48uyTfi6mOp9hPkLLGL0u9TdCO5ejRcXRptgDT6vcr3o8jTsmaiTJSI0pJpS4eYGpLvlzxkWOPAQyEeLSsrQ6LkZhoe0TnAqOetyoUdwPAMDVvKK3uJaqbjAsQpWJXPXpWmD801ZD/wlvmT+G81WLmAAQ3wPA3QhqtKXngoIUmAfULtqRuQ/Cmuyo3h7xVOoDQsRl5yunH2RjOKJa8IfXiP4fPVjNd/QkkMrq4SXTFaj2tFvUY7pf3674Un/F+egyWoIwzRqKSEJEY86/RsNmb5f83y68+X81C5p7nr1draiH7jJPQh7PJ3+B3nd3a5ztIw68QW7y2yXv+7sXAXtOgpisaLDKGEyVW2cGeswUPowz/Qh5Y/zBIpJ9lD2UE2VrS/+i80GzTbGXq5kT+T5WriwENspsg5h+o0Tu9YLcBYM3C+xCl3sPBEvcQIYex4GLgxAzdGznIVp6hPqIka32tWWDInsjfgIXj4Z3a57JvINkpwMpI56UMy3oyRKwVjzaB7PU7RCMWPezEnl7WcdtC8YtmJBjdm4MbIWTa7XOcJLW9TuYU764z84T1GztdVx/LCk0DsI6s3qHls34NGnPIIV+XGyPdyjjkKITVmqdhYVUuNfEKMNZEPsC/HE2xJM4rc9pI9lwi4MRE3GtHHjapez8qZtUxPoBXNWtQsHX1jtQFjzcD5h/V6OS0rF+uFsVY2lsI9cGMGboyc5Qc85HQNUd5cIQonTTHaQdmRT4ixZuC8521sw67EKXWwXJ/TRt7mAKyU/pVyiJe9SpS/WuukojogWIp4+QmSB3trHH+r4QfA7x+Ch6fA+uq3DpAhZHgGcGMGbnwB7kQAnMWnIVcAAAAASUVORK5CYII="><p>mare-id.github.io/natal-ama</p><button type="button" class="t s">Bagikan link</button><button type="button" class="t c">Tutup</button></dialog>
 <dialog id="be" aria-label="Buku Ende"><h2>Buku Ende malam ini</h2><div class="g"></div><button type="button" class="t">Tutup</button></dialog>
 <script>
 (()=>{
@@ -468,15 +472,20 @@ function pasang(){
  if(S.i>=0||m.querySelector('.kota')||!m.querySelector('.hero'))return;
  m.querySelector('.tag').insertAdjacentHTML('beforebegin',KOTA);
  const d=document.createElement('div');d.className='aksi';
- d.innerHTML='<button type="button" class="u" data-a="mulai">Mulai Ibadah ›</button><button type="button" data-a="lagu">♪ Buku Ende</button><button type="button" data-a="daftar">☰ Susunan Acara</button>';
+ d.innerHTML='<button type="button" class="u" data-a="mulai">Mulai Ibadah ›</button><button type="button" data-a="lagu">♪ Buku Ende</button><button type="button" data-a="daftar">☰ Susunan Acara</button><button type="button" data-a="qr" style="grid-column:1/-1">▦ Ajak Jemaat di Sebelah Anda</button>';
  d.onclick=e=>{const x=e.target.dataset.a;
   if(x=='mulai')go(0);
+  if(x=='qr')qd.showModal();
   if(x=='daftar')document.getElementById('ls').click();
   if(x=='lagu'){g.innerHTML=lagu().map(l=>`<button type="button" data-i="${l.i}"><b>${l.n}${l.ayat?`<small>:${l.ayat}</small>`:''}</b><span>${esc(l.judul)}</span><small>${l.dari}</small></button>`).join('');be.showModal()}
  };
  m.querySelector('h1').after(d);
 }
 new MutationObserver(pasang).observe(m,{childList:true});pasang();
+const qd=document.getElementById('qd'),bagi=qd.querySelector('.s'),link='https://mare-id.github.io/natal-ama/?v=2';
+qd.onclick=e=>{if(e.target==qd||e.target.classList.contains('c'))qd.close()};
+bagi.onclick=()=>{navigator.share?navigator.share({title:'Natal Ama 2026 · HKBP Hutaraja',url:link}).catch(()=>{}):navigator.clipboard?.writeText(link).then(()=>bagi.textContent='Link disalin')};
+for(const t of['touchstart','touchend','keydown'])qd.addEventListener(t,e=>e.stopPropagation(),{passive:true});
 be.onclick=e=>{const b=e.target.closest('[data-i]');if(b){be.close();go(+b.dataset.i)}else if(e.target==be||e.target.classList.contains('t'))be.close()};
 for(const t of['touchstart','touchend','keydown'])be.addEventListener(t,e=>e.stopPropagation(),{passive:true});
 if(!window.claude&&location.protocol=='https:'&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
